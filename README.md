@@ -1,2 +1,2 @@
 # my-first-repo
- "I made my first commit today."
+I am learning Git and GitHub.
